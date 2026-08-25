@@ -172,6 +172,41 @@
     ]
   },
   {
+    "id": "article-card",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Image",
+        "multi": false
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "value": "",
+        "label": "Image Description"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "tags",
+        "value": "",
+        "label": "Tags",
+        "description": "Comma-separated list of tag labels, e.g. Business, Finance"
+      },
+      {
+        "component": "richtext",
+        "name": "text",
+        "value": "",
+        "label": "Text",
+        "valueType": "string",
+        "description": "Heading (H3) followed by a short description."
+      }
+    ]
+  },
+  {
     "id": "article",
     "fields": [
       {
@@ -361,6 +396,55 @@
     ]
   },
   {
+    "id": "cta-banner",
+    "fields": [
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "heading",
+        "value": "",
+        "label": "Heading",
+        "description": "Main heading of the banner, e.g. an H2."
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "ctaText",
+        "value": "",
+        "label": "CTA Text",
+        "description": "Text to be shown inside the button."
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "cta",
+        "value": "",
+        "label": "CTA Link",
+        "description": "What link to open when clicking the button."
+      }
+    ]
+  },
+  {
+    "id": "dm-scene7-template",
+    "fields": [
+      {
+        "component": "text",
+        "name": "image",
+        "label": "Scene7 template URL",
+        "description": "Paste the full Dynamic Media image template URL (…/is/image/…?…). Use this text field (not custom-asset) if the site rewrites Scene7 links before block JS runs. Approach B, not mediabus.",
+        "valueType": "string",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Alt",
+        "value": ""
+      }
+    ]
+  },
+  {
     "id": "dm-video",
     "fields": [
       {
@@ -376,26 +460,6 @@
         "name": "videoUrl",
         "label": "DM video URL (/play player or direct .mp4)",
         "required": true
-      }
-    ]
-  },
-  {
-    "id": "dm-scene7-template",
-    "fields": [
-      {
-        "component": "text",
-        "name": "image",
-        "label": "Scene7 template URL",
-        "description": "Paste the full Dynamic Media image template URL (…/is/image/…?…). ",
-        "valueType": "string",
-        "value": ""
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "imageAlt",
-        "label": "Alt",
-        "value": ""
       }
     ]
   },
