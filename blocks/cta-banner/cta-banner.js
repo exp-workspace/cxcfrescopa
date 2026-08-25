@@ -10,17 +10,9 @@ export default function decorate(block) {
   if (heading) content.append(heading);
   if (ctaCell) content.append(ctaCell);
 
-  const arrowLeft = document.createElement('span');
-  arrowLeft.className = 'cta-banner-arrow cta-banner-arrow-left';
-  arrowLeft.setAttribute('aria-hidden', 'true');
-
-  const arrowRight = document.createElement('span');
-  arrowRight.className = 'cta-banner-arrow cta-banner-arrow-right';
-  arrowRight.setAttribute('aria-hidden', 'true');
-
   const wrapper = document.createElement('div');
   wrapper.className = 'cta-banner-inner';
-  wrapper.append(arrowLeft, content, arrowRight);
+  wrapper.append(content);
 
   block.textContent = '';
   block.append(wrapper);

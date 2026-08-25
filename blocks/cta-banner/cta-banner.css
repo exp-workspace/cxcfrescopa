@@ -1,10 +1,4 @@
-.cta-banner {
-  background-color: #1e1e1e;
-  border-radius: var(--shape-border-radius-2);
-}
-
 .cta-banner-inner {
-  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -23,7 +17,6 @@
 .cta-banner-content :where(h1, h2, h3, h4, h5, h6) {
   margin: 0;
   font: normal normal 400 2rem/1.2 var(--type-condensed-font-family);
-  color: #fff;
 }
 
 .cta-banner-content p {
@@ -36,9 +29,9 @@
 
 .cta-banner-content .button {
   display: inline-block;
-  background-color: var(--color-brand-300);
+  background-color: #1a1a1a;
   color: #fff;
-  border-radius: var(--shape-border-radius-1);
+  border-radius: 999px;
   padding: 12px 28px;
   font: normal normal 500 15px/1 var(--type-base-font-family);
   text-decoration: none;
@@ -46,41 +39,5 @@
 
 .cta-banner-content .button:hover,
 .cta-banner-content .button:focus-visible {
-  background-color: var(--color-brand-500);
-}
-
-.cta-banner-arrow {
-  display: none;
-}
-
-@media (width >= 700px) {
-  .cta-banner-arrow {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1px solid rgb(255 255 255 / 30%);
-    flex-shrink: 0;
-    color: rgb(255 255 255 / 70%);
-  }
-
-  .cta-banner-arrow-left {
-    position: absolute;
-    left: var(--spacing-big);
-  }
-
-  .cta-banner-arrow-right {
-    position: absolute;
-    right: var(--spacing-big);
-  }
-
-  .cta-banner-arrow-left::before {
-    content: '\2190';
-  }
-
-  .cta-banner-arrow-right::before {
-    content: '\2192';
-  }
+  background-color: #000;
 }

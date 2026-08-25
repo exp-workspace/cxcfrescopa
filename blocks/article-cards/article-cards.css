@@ -13,12 +13,7 @@
   }
 }
 
-.article-cards > ul > li {
-  position: relative;
-}
-
 .article-cards .article-card-image {
-  position: relative;
   border-radius: var(--shape-border-radius-2);
   overflow: hidden;
   line-height: 0;
@@ -33,10 +28,7 @@
 }
 
 .article-cards .article-card-tags {
-  position: absolute;
-  top: var(--spacing-small);
-  left: var(--spacing-small);
-  z-index: 1;
+  margin-top: var(--spacing-small);
 }
 
 .article-cards .tags {
@@ -49,17 +41,17 @@
 }
 
 .article-cards .tag {
-  background-color: var(--article-cards-tag-background, #2f6f4e);
+  background-color: var(--article-cards-tag-background, #1a1a1a);
   color: #fff;
   font: normal normal 600 12px/1 var(--type-base-font-family);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   padding: 6px 12px;
-  border-radius: 999px;
+  border-radius: var(--shape-border-radius-1);
 }
 
 .article-cards .article-card-body {
-  margin-top: var(--spacing-small);
+  margin-top: var(--spacing-xsmall);
 }
 
 .article-cards .article-card-body h3 {
